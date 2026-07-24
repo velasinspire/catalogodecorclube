@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "code": "222180",
+    "name": "Suqueira com Pé e Tampa Abaulada 4,5L Cristal",
+    "image": "suqueira-com-pe-e-tampa-aabaolada-4-5l-cristal.png",
+    "price": 185.0,
+    "minQty": 1
+  },
+  {
+    "id": 2,
+    "code": "221566",
+    "name": "Suqueira com Pé e Tampa Diamond 2L Cristal",
+    "image": "suqueira-com-pe-e-tampa-diamond-2l-cristal.png",
+    "price": 115.0,
+    "minQty": 1
+  },
+  {
+    "id": 3,
+    "code": "221442",
+    "name": "Suqueira Butterfly 4,5L Cristal Ecológico",
+    "image": "suqueira-butterfly-4-5l-cristal-ecologico.png",
+    "price": 185.0,
+    "minQty": 1
+  },
+  {
+    "id": 4,
+    "code": "221612",
+    "name": "Conjunto Jarra com 6 Taças Lavanda 1,3L/240ml Cristal Ecológico",
+    "image": "conjunto-jarra-com-6-tacas-lavanda-1-3l-240ml-cristal-ecolog.png",
+    "price": 224.9,
+    "minQty": 1
+  },
+  {
+    "id": 5,
+    "code": "222004",
+    "name": "Prato para Doce 2 Andares Butterfly com Fio de Ouro 20cm/26cm Cristal Ecológico",
+    "image": "prato-para-doce-2-andares-butterfly-com-fio-de-ouro-20cm-26c.png",
+    "price": 125.9,
+    "minQty": 1
+  },
+  {
+    "id": 6,
+    "code": "220846",
+    "name": "Chaleira de Vidro Borossilicato com Filtro Abelhas 650ml",
+    "image": "chaleira-de-vidro-borossilicato-com-filtro-abelhas-650ml.png",
+    "price": 122.9,
+    "minQty": 1
+  },
+  {
+    "id": 7,
+    "code": "220845",
+    "name": "Conjunto 2 Xícaras Borossilicato Abelhas 180ml",
+    "image": "conjunto-2-xicaras-borossilicato-abelhas-180ml.png",
+    "price": 79.9,
+    "minQty": 1
+  },
+  {
+    "id": 8,
+    "code": "807044",
+    "name": "Bandeja de Cristal 23,8cm x 14cm",
+    "image": "bandeja-de-cristal-23-8cm-x-14cm.png",
+    "price": 29.9,
+    "minQty": 1
+  },
+  {
+    "id": 9,
+    "code": "222568",
+    "name": "Conjunto 3 Petisqueiras de Cerâmica com Bandeja Lemon 10cm x 30cm x 3,5cm Bambu",
+    "image": "conjunto-3-petisqueiras-de-ceramica-com-bandeja-lemon-10cm-x.png",
+    "price": 79.9,
+    "minQty": 1
+  },
+  {
+    "id": 10,
+    "code": "222835",
+    "name": "Conjunto Jarra com 6 Taças Siciliano Hand Painting 1,5L/240ml Cristal Ecológico",
+    "image": "conjunto-jarra-com-6-tacas-siciliano-hand-painting-1-5l-240m.png",
+    "price": 329.9,
+    "minQty": 1
+  },
+  {
+    "id": 11,
+    "code": "223555",
+    "name": "Vaso Siciliano Hand Painting 16cm Vidro",
+    "image": "vaso-siciliano-hand-painting-16cm-vidro.png",
+    "price": 49.9,
+    "minQty": 1
+  },
+  {
+    "id": 12,
+    "code": "8524",
+    "name": "Conjunto 3 Peças de Chá de Porcelana Borboletas",
+    "image": "conjunto-3-pecas-de-cha-de-porcelana-borboletas.png",
+    "price": 129.9,
+    "minQty": 1
+  },
+  {
+    "id": 13,
+    "code": "805461",
+    "name": "Conjunto 9 Peças para Sushi de Bambu",
+    "image": "conjunto-9-pecas-para-sushi-de-bambu.png",
+    "price": 89.9,
+    "minQty": 1
+  },
+  {
+    "id": 14,
+    "code": "223188",
+    "name": "Conjunto 2 Peças Tábua com Bandeja Encanto de Natal 33cm x 1,5cm Bambu",
+    "image": "conjunto-2-pecas-tabua-com-bandeja-encanto-de-natal-33cm-x-1.png",
+    "price": 110.5,
+    "minQty": 1
+  },
+  {
+    "id": 15,
+    "code": "223184",
+    "name": "Conjunto 3 Peças para Queijo com Tábua e Faca Encanto de Natal 29cm x 17cm x 1cm Bambu",
+    "image": "conjunto-3-pecas-para-queijo-com-tabua-e-faca-encanto-de-nat.png",
+    "price": 85.9,
+    "minQty": 1
+  },
+  {
+    "id": 16,
+    "code": "223189",
+    "name": "Conjunto 4 Peças Para Queijo Bandeja de Bambu e Tábua Encanto de Natal 25cm x 17cm x 1 cm",
+    "image": "conjunto-4-pecas-para-queijo-bandeja-de-bambu-e-tabua-encant.png",
+    "price": 85.9,
+    "minQty": 1
+  },
+  {
+    "id": 17,
+    "code": "223186",
+    "name": "Bandeja Decorativa Encanto de Natal 28,5cm x 24cm x 4,5cm Cerâmica",
+    "image": "bandeja-decorativa-encanto-de-natal-28-5cm-x-24cm-x-4-5cm-ce.png",
+    "price": 74.9,
+    "minQty": 1
+  },
+  {
+    "id": 18,
+    "code": "223192",
+    "name": "Conjunto 3 Peças Petisqueira Quadrada Colher e Suporte Encanto de Natal 9cm x 9cm x 7cm",
+    "image": "conjunto-3-pecas-petisqueira-quadrada-colher-e-suporte-encan.png",
+    "price": 44.9,
+    "minQty": 1
+  },
+  {
+    "id": 19,
+    "code": "222567",
+    "name": "Conjunto 3 Petisqueira de Vidro com Bandeja Cherry 24cm x 8cm x 5,5cm Bambu",
+    "image": "conjunto-3-petisqueira-de-vidro-com-bandeja-cherry-24cm-x-8c.jpeg",
+    "price": 79.9,
+    "minQty": 1
+  },
+  {
+    "id": 20,
+    "code": "222566",
+    "name": "Conjunto 2 Potes de Vidro com colher e Bandeja Cherry 19 cm x 9,5cm x 10,5cm Bambu",
+    "image": "conjunto-2-potes-de-vidro-com-colher-e-bandeja-cherry-19-cm-.jpeg",
+    "price": 109.9,
+    "minQty": 1
+  },
+  {
+    "id": 21,
+    "code": "5465",
+    "name": "Conjunto 3 Petisqueiras com Bandeja de Bambu 33cm x 25cm x 4cm",
+    "image": "conjunto-3-petisqueiras-com-bandeja-de-bambu-33cm-x-25cm-x-4.jpeg",
+    "price": 114.9,
+    "minQty": 1
+  },
+  {
+    "id": 22,
+    "code": "7970",
+    "name": "Suporte para Doces de 2 Andares de Bambu com Moldura de Metal 19,5cm x 19,5cm x 26cm",
+    "image": "suporte-para-doces-de-2-andares-de-bambu-com-moldura-de-meta.jpeg",
+    "price": 209.9,
+    "minQty": 1
+  },
+  {
+    "id": 23,
+    "code": "220143",
+    "name": "Prato para Bolo de Bambu com Pé 20cm x 7cm",
+    "image": "prato-para-bolo-de-bambu-com-pe-20cm-x-7cm.jpeg",
+    "price": 99.5,
+    "minQty": 1
+  },
+  {
+    "id": 24,
+    "code": "221653",
+    "name": "Tábua Redonda com Alça Nature 33,5cm x 28,5cm x 1,5cm Bambu",
+    "image": "tabua-redonda-com-alca-nature-33-5cm-x-28-5cm-x-1-5cm-bambu.png",
+    "price": 115.0,
+    "minQty": 1
+  },
+  {
+    "id": 25,
+    "code": "222519",
+    "name": "Cesta Botânica 29cm x 20cm x 7cm Rattan",
+    "image": "cesta-botanica-29cm-x-20cm-x-7cm-rattan.png",
+    "price": 99.9,
+    "minQty": 1
+  },
+  {
+    "id": 26,
+    "code": "222517",
+    "name": "Cesta Terraço 28cm x 20cm x 8cm Rattan",
+    "image": "cesta-terraco-28cm-x-20cm-x-8cm-rattan.png",
+    "price": 95.9,
+    "minQty": 1
+  },
+  {
+    "id": 27,
+    "code": "221453",
+    "name": "Bandeja Redonda com Alça Kali 30cm x 4,5cm Plástico",
+    "image": "bandeja-redonda-com-alca-kali-30cm-x-4-5cm-plastico.png",
+    "price": 99.9,
+    "minQty": 1
+  }
+]
