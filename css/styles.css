@@ -830,6 +830,10 @@ img { max-width: 100%; display: block; }
   border-color: rgba(255,255,255,0.35);
 }
 .btn-header-rules svg { flex-shrink: 0; }
+.btn-header-rules--active {
+  background: rgba(255,255,255,0.08);
+  border-color: rgba(255,255,255,0.22);
+}
 
 /* ——— CART PURCHASE TYPE ——— */
 .cart-purchase-type {
@@ -1020,6 +1024,75 @@ img { max-width: 100%; display: block; }
 .rules-title em { color: var(--sage); font-style: italic; }
 .rules-subtitle { font-size: 15px; color: var(--ink-soft); font-weight: 300; }
 
+.rules-intro {
+  max-width: 660px; margin: 0 auto 52px;
+  text-align: center;
+}
+.rules-intro-kicker,
+.rules-cta-eyebrow {
+  display: block; margin-bottom: 8px;
+  color: var(--sage-dark); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.18em; text-transform: uppercase;
+}
+.rules-intro h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px; font-weight: 400; margin-bottom: 10px;
+}
+.rules-intro p { color: var(--ink-soft); font-size: 14px; line-height: 1.7; }
+
+.rules-steps {
+  list-style: none;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px; margin-bottom: 56px;
+}
+.rules-step {
+  position: relative; min-height: 230px;
+  padding: 28px 24px 24px;
+  background: var(--white); border: 1px solid rgba(44,40,32,0.07);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.rules-step:last-child { grid-column: 1 / -1; min-height: auto; }
+.rules-step-number {
+  display: block; margin-bottom: 32px;
+  color: var(--sage); font-family: 'Cormorant Garamond', serif;
+  font-size: 18px; font-weight: 600; letter-spacing: 0.08em;
+}
+.rules-step-number::after {
+  content: ''; display: inline-block; width: 36px; height: 1px;
+  margin: 0 0 5px 10px; background: var(--sage-light);
+}
+.rules-step h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 25px; font-weight: 400; margin-bottom: 8px;
+}
+.rules-step p { color: var(--ink-soft); font-size: 13.5px; line-height: 1.65; }
+.rules-step-note {
+  display: block; margin-top: 14px; padding: 11px 13px;
+  color: var(--sage-dark); background: rgba(122,140,114,0.1);
+  border-radius: var(--radius-sm); font-size: 12px; line-height: 1.55;
+}
+
+.rules-important {
+  display: grid; grid-template-columns: 0.8fr 1.5fr; gap: 44px;
+  padding: 42px; margin-bottom: 56px;
+  background: var(--linen-dark); border-radius: var(--radius);
+}
+.rules-important-heading span {
+  display: block; margin-bottom: 10px;
+  color: var(--stone); font-size: 10px; font-weight: 600;
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.rules-important-heading h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 32px; font-weight: 400; line-height: 1.1;
+}
+.rules-important ul { list-style: none; display: flex; flex-direction: column; gap: 20px; }
+.rules-important li { padding-bottom: 20px; border-bottom: 1px solid rgba(44,40,32,0.1); }
+.rules-important li:last-child { padding-bottom: 0; border-bottom: none; }
+.rules-important strong { display: block; margin-bottom: 4px; font-size: 13px; color: var(--ink); }
+.rules-important p { color: var(--ink-soft); font-size: 12.5px; line-height: 1.6; }
+
 /* Section */
 .rules-section {
   display: flex; gap: 20px; align-items: flex-start;
@@ -1163,6 +1236,11 @@ img { max-width: 100%; display: block; }
   display: flex; flex-direction: column; align-items: center; gap: 16px;
 }
 .rules-cta p { color: rgba(255,255,255,0.6); font-size: 14px; }
+.rules-cta h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--white); font-size: 34px; font-weight: 400;
+}
+.rules-cta .rules-cta-eyebrow { color: var(--sage-light); margin-bottom: -8px; }
 .rules-cta-btn {
   display: inline-flex; align-items: center; gap: 10px;
   background: #25D366; color: var(--white);
@@ -1183,6 +1261,12 @@ img { max-width: 100%; display: block; }
 @media (max-width: 600px) {
   .rules-section { flex-direction: column; gap: 14px; }
   .rules-section-icon { width: 40px; height: 40px; }
+  .rules-hero { padding: 42px 8px 36px; margin-bottom: 38px; }
+  .rules-intro { margin-bottom: 36px; }
+  .rules-steps { grid-template-columns: 1fr; }
+  .rules-step, .rules-step:last-child { grid-column: auto; min-height: auto; }
+  .rules-step-number { margin-bottom: 22px; }
+  .rules-important { grid-template-columns: 1fr; gap: 28px; padding: 28px 22px; }
 }
 
 /* ——— FOOTER ——— */
